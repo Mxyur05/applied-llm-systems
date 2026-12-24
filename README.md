@@ -8,6 +8,8 @@ https://github.com/user-attachments/assets/06bdede8-300d-412f-bd54-0c447e9f218f
 
 Production-updated Python primitives for building reliable LLM systems — eval harnesses, typed tool loops, adaptive thinking, hybrid RAG with citations, and MCP v2 servers — backed by offline `pytest` suites.
 
+[![Claude Academy: Building with the Claude API](https://img.shields.io/badge/Claude%20Academy-Building%20with%20the%20Claude%20API-C15F3C?style=flat-square&logo=anthropic&logoColor=white)](https://academy.claude.com/verify/0b4655193724d3e49e67285966bf7435)
+
 ## Architecture
 
 ```mermaid
