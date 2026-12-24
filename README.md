@@ -53,6 +53,16 @@ Copy-Item .env.example .env
 # Run offline tests (no API key required)
 pytest -v
 ```
+## Credential & Origin
+
+This repository was built to apply the patterns covered in **Claude Academy's *Building with the Claude API*** course.
+
+- **Credential:** Course Completion Badge — *Building with the Claude API*
+- **Issuer:** Anthropic / Claude Academy
+- **Issued:** December 23, 2026
+- **Presented to:** Mishra Mayur
+- **Verification ID:** `0b4655193724d3e49e67285966bf7435`
+- **Verify:** https://academy.claude.com/verify/0b4655193724d3e49e67285966bf7435
 
 ## License
 
