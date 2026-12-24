@@ -1,0 +1,28 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "applied-llm-systems"
+version = "0.1.0"
+description = "Production-updated Python primitives for LLM evals, tool loops, hybrid RAG, and MCP v2."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+    "anthropic>=2.25.0",
+    "mcp[cli]>=2.4.0",
+    "pydantic",
+    "python-dotenv",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/llm_systems"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
