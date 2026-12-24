@@ -25,4 +25,6 @@ dev = [
 packages = ["src/llm_systems"]
 
 [tool.pytest.ini_options]
-testpaths = ["tests"]
+filterwarnings = [
+    "ignore:cannot collect test class 'TestCase':pytest.PytestCollectionWarning",
+]
