@@ -4,7 +4,7 @@ https://github.com/user-attachments/assets/06bdede8-300d-412f-bd54-0c447e9f218f
 
 # applied-llm-systems
 
-Production-updated Python primitives for building reliable LLM systems ? eval harnesses, typed tool loops, adaptive thinking, hybrid RAG with citations, and MCP v2 servers ? backed by offline `pytest` suites.
+Production-updated Python primitives for building reliable LLM systems — eval harnesses, typed tool loops, adaptive thinking, hybrid RAG with citations, and MCP v2 servers — backed by offline `pytest` suites.
 
 ## Architecture
 
@@ -53,6 +53,6 @@ pytest -v
 
 ## License
 
-MIT ? see [LICENSE](LICENSE).
+MIT — see [LICENSE](LICENSE).
 
 Independent project; not affiliated with, sponsored by, or endorsed by Anthropic, PBC.
